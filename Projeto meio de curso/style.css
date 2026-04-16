@@ -1,0 +1,53 @@
+
+body {
+    font-family: sans-serif;
+    max-width: 800px; 
+    margin: 0 auto;   
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+header, main, section, footer {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+}
+
+nav {
+    margin-bottom: 20px;
+}
+
+img {
+    max-width: 100%; 
+    height: auto;
+}
+
+
+main {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+aside {
+    border-left: 2px solid #333;
+    padding-left: 15px;
+}
+
+/* Configuração Geral */
+body {
+    background-color: #f4f4f4; /* Cinza clarinho de fundo */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0 auto;
+    max-width: 900px; /* Deixa o site centralizado e não muito largo */
+    padding: 20px;
+    color: #333;
+}
+
+/* Cabeçalho e Navegação */
+header{
+  background-color: white;
+    padding: 30px;
+    text-align: center
+}
